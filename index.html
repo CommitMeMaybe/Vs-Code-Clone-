@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code Interface Clone</title>
+    <!-- Load Material Symbols for icons (Explorer, Search, etc.) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="vscode-clone">
+
+        <!-- 1. Combined Top Menu/Title Bar -->
+        <div id="menu-bar">
+            <!-- Left Side: Menu Items -->
+            <div class="menu-group left-group">
+                <div class="logo"><img src="./Image/visual-studio-code-svgrepo-com.svg" alt=""></div>
+                <div class="menu-item">File</div>
+                <div class="menu-item">Edit</div>
+                <div class="menu-item">Selection</div>
+                <div class="menu-item">Go</div>
+                <div class="menu-item">Run</div>
+                <div class="menu-item">View</div>
+                <div class="menu-item">Terminal</div>
+                <div class="menu-item">Help</div>
+            </div>
+
+            <!-- Center: Navigation, Title, and Search Bar -->
+            <div class="menu-group center-group">
+                <div class="os-nav-buttons">
+                    <span class="material-symbols-outlined nav-arrow">arrow_back</span>
+                    <span class="material-symbols-outlined nav-arrow">arrow_forward</span>
+                </div>
+                <div class="os-title-search">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                    <span class="title-text">Vscode Clone</span>
+                  
+                </div>
+                
+                <div class="os-nav-buttons">
+                  <span class="material-symbols-outlined nav-arrow">chat_bubble</span>
+                   <span class="material-symbols-outlined nav-arrow">keyboard_arrow_down</span>
+                </div>
+            </div>
+
+            <!-- Right Side: Window Controls -->
+            <div class="menu-group right-group">
+                <span class="material-symbols-outlined window-control-icon">grid_view</span>
+                <span class="material-symbols-outlined window-control-icon">check_box_outline_blank</span>
+                <span class="material-symbols-outlined window-control-icon maximize-icon">crop_square</span>
+                <span class="material-symbols-outlined window-control-icon minimize-icon">remove</span>
+                <span class="material-symbols-outlined window-control-icon close-button">close</span>
+            </div>
+        </div>
+
+        <!-- 3. Main Workspace -->
+        <div id="workspace">
+
+            <!-- 3a. Left Activity Bar -->
+            <div id="activity-bar">
+                <div class="activity-top">
+                    <!-- Explorer (Active) -->
+                    <div class="activity-icon active">
+                        <span class="material-symbols-outlined">description</span>
+                    </div>
+                    <!-- Search -->
+                    <div class="activity-icon">
+                        <span class="material-symbols-outlined">search</span>
+                    </div>
+                    <!-- Git -->
+                    <div class="activity-icon">
+                        <span class="material-symbols-outlined">commit</span>
+                    </div>
+                    <!-- Debug -->
+                    <div class="activity-icon">
+                        <span class="material-symbols-outlined">bug_report</span>
+                    </div>
+                    <!-- Extensions -->
+                    <div class="activity-icon">
+                        <span class="material-symbols-outlined">extension</span>
+                    </div>
+                </div>
+                <div class="activity-bottom">
+                    <!-- Settings -->
+                    <div class="activity-icon">
+                        <span class="material-symbols-outlined">settings</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3b. Left Sidebar (Chat/AI Panel) -->
+            <div id="sidebar">
+                <div class="sidebar-header">CHAT</div>
+
+                <div class="ai-panel">
+                    <h3>Ask about your code</h3>
+                    <p>AI responses may be inaccurate.</p>
+                    <a href="#">Generate Agent Instructions to onboard AI onto your codebase.</a>
+                </div>
+
+                <div class="codebase-panel">
+                    <p>
+                        <span>
+                        <span class="material-symbols-outlined" style="font-size: 16px;">folder_open</span> 
+                        </span> 
+                      index.html 77:78
+                    </p>
+                </div>
+
+                <div class="input-bar">
+                    <span class="icon material-symbols-outlined">add_box</span>
+                    <input type="text" placeholder="Add context (#), extensions (@), commands (/)">
+                    <span class="icon material-symbols-outlined">mic</span>
+                    <span class="icon material-symbols-outlined">send</span>
+                </div>
+            </div>
+
+            <!-- 3c. Editor Group -->
+            <div id="editor-group">
+                <div id="tab-bar">
+                    <div class="editor-tab active">
+                        index.html
+                        <span class="tab-close material-symbols-outlined">close</span>
+                    </div>
+                    <div class="editor-tab">
+                        style.css
+                        <span class="tab-close material-symbols-outlined">close</span>
+                    </div>
+                    <div class="editor-tab" style="color: #4a90e2;">
+                        <span class="material-symbols-outlined" style="font-size: 16px; margin-right: 5px;">add</span>
+                        New File
+                        <span class="tab-close material-symbols-outlined">close</span>
+                    </div>
+                </div>
+                
+                <!-- Main Editor/Code Area (Empty Div as requested) -->
+                <div id="code-editor">
+                    <img src="./Image/vscodearea.png" alt="">
+                </div>
+            </div>
+
+            <!-- 3d. Right Activity Bar (Hidden by default in the image, but common) -->
+            <div id="right-activity-bar" style="border-left: 1px solid #1a1a1a;">
+                 <!-- Notifications/Comment -->
+                <div class="activity-icon">
+                    <span class="material-symbols-outlined">notifications</span>
+                </div>
+                 <!-- Search -->
+                <div class="activity-icon">
+                    <span class="material-symbols-outlined">search_check</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 4. Status Bar -->
+        <div id="status-bar">
+            <div class="status-left">
+                <div class="status-item">
+                    <span class="material-symbols-outlined status-icon" style="font-size: 14px;">commit</span>main
+                </div>
+                <div class="status-item">
+                    <span class="material-symbols-outlined status-icon" style="font-size: 14px;">sync</span>
+                </div>
+            </div>
+            <div class="status-right">
+                <div class="status-item">Spaces: 2</div>
+                <div class="status-item">UTF-8</div>
+                <div class="status-item">CRLF</div>
+                <div class="status-item">HTML</div>
+                <div class="status-item">
+                    <span class="material-symbols-outlined status-icon" style="font-size: 14px;">settings_power</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
